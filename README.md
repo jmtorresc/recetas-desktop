@@ -203,6 +203,15 @@ git push origin main desktop-vX.Y.Z
 build-aux/build-flatpak.sh
 ```
 
+La versión se distribuye desde un repositorio Flatpak propio, no desde Flathub. `build-and-publish.sh` la compila, la firma y la sube; quien tiene el repositorio añadido la recibe con `flatpak update` o desde GNOME Software. Necesita el proyecto del repositorio en `~/Proyectos/flatpak.jamonete.com` (o donde diga `FLATPAK_REPO_DIR`), que es quien tiene la clave de firma:
+
+```bash
+./build-and-publish.sh              # compila, firma y sube
+./build-and-publish.sh --no-deploy  # compila y firma, sin subir
+```
+
+Para que se reciba como actualización de la misma aplicación no pueden cambiar ni el identificador del manifiesto (`com.jamonete.Recetas`) ni la rama.
+
 Si la versión usa algo nuevo de la API, el servidor se sube y se despliega antes (`docs/despliegue.md`).
 
 ## Seguridad
