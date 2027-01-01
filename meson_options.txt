@@ -1,0 +1,4 @@
+option('profile', type: 'combo', choices: ['default', 'development'], value: 'default',
+  description: 'The development profile has its own ID and icon, and installs next to the published one')
+option('offline', type: 'boolean', value: false,
+  description: 'Build with the Cargo dependencies vendored beforehand (no network)')

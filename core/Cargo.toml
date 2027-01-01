@@ -1,0 +1,32 @@
+[package]
+name = "recetas-core"
+description = "Model, API client, OAuth session and local copy of Coquus"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+publish = false
+
+[lints]
+workspace = true
+
+[dependencies]
+base64 = "0.23"
+jiff = "1"
+rand = "0.10"
+# TLS con el OpenSSL y los certificados del sistema (del runtime de GNOME en Flatpak); verificación siempre activa.
+reqwest = { version = "0.13", default-features = false, features = ["native-tls", "http2", "charset", "json", "form", "multipart", "query", "system-proxy", "gzip"] }
+# SQLite compilado con la aplicación: misma versión en el equipo y en Flatpak.
+# Las reglas de las raciones y de los tiempos son las de la web, con sus mismas expresiones
+fancy-regex = "0.22"
+rusqlite = { version = "0.43", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.11"
+thiserror = "2"
+tokio = { version = "1", features = ["rt", "net", "time", "sync", "macros", "io-util"] }
+tracing = "0.1"
+url = { version = "2", features = ["serde"] }
+
+[dev-dependencies]
+tokio = { version = "1", features = ["rt", "macros", "test-util"] }

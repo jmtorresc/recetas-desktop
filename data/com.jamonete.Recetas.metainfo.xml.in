@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.jamonete.Recetas</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+
+  <name>Coquus</name>
+  <summary>Your recipe book, always at hand</summary>
+  <description>
+    <p>
+      Coquus shows the recipes you keep on a Coquus server, with their ingredients and steps, and lets you find
+      the one you are looking for by dish or by ingredient.
+    </p>
+    <p>Features:</p>
+    <ul>
+      <li>Browse by category or tag and keep your favorites together</li>
+      <li>Search by dish, by ingredient or by any word of the recipe</li>
+      <li>Ingredients and steps side by side, or one below the other in a narrow window</li>
+      <li>Change the servings and every amount is recalculated</li>
+      <li>Cook one step at a time in large type, with timers that ring and a screen that stays on</li>
+      <li>Write new recipes and change, duplicate or delete the ones you have</li>
+      <li>Find your recipes from the GNOME Activities overview</li>
+      <li>See the photos of each recipe, and add, sort or remove them</li>
+      <li>Rate each recipe, write your own notes about it and note the days you cook it</li>
+      <li>Manage the categories and the tags, if you administer the recipe book</li>
+      <li>Print a recipe or save it as a PDF, and copy its list of ingredients</li>
+      <li>Everything works without a connection: read all your recipes and change them, and the changes are sent later</li>
+      <li>Sign in through your browser; the session is stored in the system keyring</li>
+    </ul>
+  </description>
+
+  <developer id="com.jamonete">
+    <name translate="no">Jaime Torres de la Cruz</name>
+  </developer>
+
+  <url type="homepage">https://recetas.jamonete.com</url>
+
+  <launchable type="desktop-id">com.jamonete.Recetas.desktop</launchable>
+  <translation type="gettext">recetas</translation>
+  <content_rating type="oars-1.1"/>
+
+  <requires>
+    <display_length compare="ge">360</display_length>
+    <internet>first-run</internet>
+  </requires>
+  <supports>
+    <control>keyboard</control>
+    <control>pointing</control>
+    <control>touch</control>
+  </supports>
+
+  <!-- Colores de la paleta Blueberry: arándano claro y noche -->
+  <branding>
+    <color type="primary" scheme_preference="light">#c2c7dd</color>
+    <color type="primary" scheme_preference="dark">#262d47</color>
+  </branding>
+
+  <releases>
+    <release version="0.16.0" date="2026-12-27">
+      <description>
+        <p>A recipe can now be exported as a PDF sheet.</p>
+        <ul>
+          <li>“Export as PDF” in the recipe menu saves a laid-out sheet with the photo, the ingredients, the steps and your notes, with the amounts you are viewing</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.15.0" date="2026-12-27">
+      <description>
+        <p>You can now report a recipe that should not be in the recipe book.</p>
+        <ul>
+          <li>“Report” in the menu of other people’s recipes lets you report the recipe or its author, in your browser</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.14.0" date="2026-12-26">
+      <description>
+        <p>Administrators can now reach the accounts of the recipe book from the main menu.</p>
+        <ul>
+          <li>“Manage Users” opens the page where accounts are created, in your browser</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.13.0" date="2026-12-26">
+      <description>
+        <p>You can now delete your data without closing your account.</p>
+        <ul>
+          <li>In Preferences, “Delete My Data” opens the page where you choose what to delete, and confirm it with your password</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.12.0" date="2026-12-26">
+      <description>
+        <p>Coquus now opens with a home page, and has a new icon.</p>
+        <ul>
+          <li>The home page shows your favorites and the latest recipes</li>
+          <li>Recipes can be shown in a compact list, to see more of them at once</li>
+          <li>The buttons of what you have noted about a recipe are more discreet</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.11.0" date="2026-12-26">
+      <description>
+        <p>Recetas is now called Coquus. Your recipes, your session and your settings stay as they were.</p>
+        <ul>
+          <li>The average rating of a recipe is updated as soon as you rate it</li>
+          <li>Cooking a recipe twice on the same day is counted only once</li>
+          <li>The latest recipes appear in the same order as on the web</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.10.0" date="2026-12-25">
+      <description>
+        <p>The whole recipe book is now on your computer, and everything works without a connection.</p>
+        <ul>
+          <li>Read, search and cook any recipe without a connection, even the ones you have never opened</li>
+          <li>Create, edit, rate or delete recipes at any time: the changes are sent as soon as there is a connection</li>
+          <li>If someone else has changed the same recipe, you choose which one to keep, or keep both</li>
+          <li>What others change shows up on its own, and lists open at once</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.9.0" date="2026-12-25">
+      <description>
+        <p>Photos can be seen up close, and the whole application has been reviewed against the GNOME guidelines.</p>
+        <ul>
+          <li>Zoom in on a photo with the wheel, by pinching, with a double click or with the keyboard, and drag it to look around</li>
+          <li>Undo with Ctrl + Z after deleting a recipe or removing it from your favorites</li>
+          <li>Show or hide the ingredients with F9 while cooking</li>
+          <li>Hold Alt to jump to any field of the editor and of the preferences</li>
+          <li>Buttons cannot be pressed until there is something to save</li>
+          <li>With very large text, nothing is cut off any more</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.8.1" date="2026-12-25">
+      <description>
+        <p>Coquus is easier to use with the keyboard and with a screen reader.</p>
+        <ul>
+          <li>Tab leaves the list of recipes, and the arrow keys move through it</li>
+          <li>A screen reader says what is known about a recipe, each step, the timers and the photos</li>
+          <li>With reduced motion, steps and photos no longer slide</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.8.0" date="2026-12-25">
+      <description>
+        <p>Your recipes can now be found without opening Coquus.</p>
+        <ul>
+          <li>Type in the Activities overview and the recipes that match show up there</li>
+          <li>Choosing one opens it; without a connection, it finds the ones you have already seen</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.7.0" date="2026-12-24">
+      <description>
+        <p>Photos arrive on the desktop.</p>
+        <ul>
+          <li>The recipe shows all its photos, and a viewer to see them whole, one by one</li>
+          <li>Add photos from the editor: choose them, drop them on the window or paste them</li>
+          <li>Drag them to sort them (the first one is the cover) and say what each one shows</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.6.0" date="2026-12-24">
+      <description>
+        <p>Each recipe now keeps what you think of it.</p>
+        <ul>
+          <li>Rate a recipe from one to five stars, and see the average of everyone who has rated it</li>
+          <li>Write your own notes about it: only you can see them, and they are printed with the recipe</li>
+          <li>Note that you have cooked it today, from the recipe or when you finish cooking</li>
+          <li>The cards show the average rating</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.5.0" date="2026-12-24">
+      <description>
+        <p>Categories and tags can now be managed here by those who administer the recipe book.</p>
+        <ul>
+          <li>Add a category, rename it, change its icon, or drag it to another place</li>
+          <li>Rename or delete a tag</li>
+          <li>The sidebar and the recipes show the change right away</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.4.0" date="2026-12-24">
+      <description>
+        <p>Recipes can now be written here too.</p>
+        <ul>
+          <li>Add a recipe, or change one: its ingredients and steps are written one per row and reordered by dragging</li>
+          <li>Paste a whole list of ingredients or steps and each line goes to its own row</li>
+          <li>Duplicate a recipe, or delete it and undo it right afterwards</li>
+          <li>Nothing is lost by accident: leaving with changes asks first</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.3.0" date="2026-12-24">
+      <description>
+        <p>Recipes can now leave the screen.</p>
+        <ul>
+          <li>Print a recipe, or save it as a PDF, with the servings you have chosen</li>
+          <li>Copy the list of ingredients to paste it anywhere</li>
+          <li>The ingredients keep their place next to a very long step</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.2.0" date="2026-12-24">
+      <description>
+        <p>Coquus is now ready for the kitchen.</p>
+        <ul>
+          <li>Change the servings and the amounts of the ingredients are recalculated</li>
+          <li>Check off the ingredients and the steps as you go</li>
+          <li>Cooking mode: one step at a time, in large type and without the screen turning off</li>
+          <li>Timers for the times mentioned in the steps, or any other, that ring when they end</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.1.0" date="2026-12-24">
+      <description>
+        <p>First version: your recipes on the desktop, to browse, search and read.</p>
+      </description>
+    </release>
+  </releases>
+</component>

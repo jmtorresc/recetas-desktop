@@ -1,0 +1,2017 @@
+# Spanish translation of Coquus.
+# This file is distributed under the same license as the Coquus package.
+msgid ""
+msgstr ""
+"Project-Id-Version: recetas\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-27 20:26+0100\n"
+"PO-Revision-Date: 2026-12-24 18:40+0100\n"
+"Last-Translator: Jaime Torres de la Cruz\n"
+"Language-Team: Spanish\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: data/com.jamonete.Recetas.desktop.in:2
+#: data/com.jamonete.Recetas.metainfo.xml.in:7
+msgid "Coquus"
+msgstr "Coquus"
+
+#: data/com.jamonete.Recetas.desktop.in:3
+msgid "Recipe Book"
+msgstr "Recetario"
+
+#: data/com.jamonete.Recetas.desktop.in:4
+msgid "Keep your recipes at hand and cook them"
+msgstr "Ten tus recetas a mano y cocínalas"
+
+#. Translators: Search terms to find this application. Do NOT translate or localize the semicolons! The list MUST also end with a semicolon!
+#: data/com.jamonete.Recetas.desktop.in:11
+msgid "Recipes;Cooking;Kitchen;Food;Cookbook;Ingredients;Dishes;"
+msgstr "Recetas;Cocina;Cocinar;Comida;Recetario;Ingredientes;Platos;"
+
+#: data/com.jamonete.Recetas.gschema.xml:16
+msgid "Window width"
+msgstr "Ancho de la ventana"
+
+#: data/com.jamonete.Recetas.gschema.xml:20
+msgid "Window height"
+msgstr "Alto de la ventana"
+
+#: data/com.jamonete.Recetas.gschema.xml:24
+msgid "Whether the window is maximized"
+msgstr "Si la ventana está maximizada"
+
+#: data/com.jamonete.Recetas.gschema.xml:28
+msgid "Server address"
+msgstr "Dirección del servidor"
+
+#: data/com.jamonete.Recetas.gschema.xml:29
+msgid ""
+"Address of the Coquus server of the last session. The session itself is "
+"stored in the system keyring."
+msgstr ""
+"Dirección del servidor de Coquus de la última sesión. La sesión se guarda en "
+"el llavero del sistema."
+
+#: data/com.jamonete.Recetas.gschema.xml:33
+msgid "Ask for the account when signing in"
+msgstr "Preguntar por la cuenta al iniciar sesión"
+
+#: data/com.jamonete.Recetas.gschema.xml:34
+msgid ""
+"Set when someone signs out, so that the browser does not sign the same "
+"account in again by itself."
+msgstr ""
+"Se activa al cerrar la sesión, para que el navegador no vuelva a entrar él "
+"solo con la misma cuenta."
+
+#: data/com.jamonete.Recetas.gschema.xml:38
+msgid "Last section shown"
+msgstr "Última sección abierta"
+
+#: data/com.jamonete.Recetas.gschema.xml:39
+msgid ""
+"“home”, “all”, “favorites”, “category:” or “tag:” followed by its short name."
+msgstr ""
+"«home», «all», «favorites», «category:» o «tag:» seguido de su nombre corto."
+
+#: data/com.jamonete.Recetas.gschema.xml:43
+msgid "Order of the recipes"
+msgstr "Orden de las recetas"
+
+#: data/com.jamonete.Recetas.gschema.xml:47
+msgid "Show the recipes in a compact list"
+msgstr "Mostrar las recetas en una lista compacta"
+
+#: data/com.jamonete.Recetas.gschema.xml:51
+msgid "Light or dark style"
+msgstr "Estilo claro u oscuro"
+
+#: data/com.jamonete.Recetas.gschema.xml:55
+msgid "Whether the cooking mode fills the whole screen"
+msgstr "Si el modo cocina ocupa toda la pantalla"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:8 src/application.rs:256
+msgid "Your recipe book, always at hand"
+msgstr "Tu recetario, siempre a mano"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:10
+msgid ""
+"Coquus shows the recipes you keep on a Coquus server, with their ingredients "
+"and steps, and lets you find the one you are looking for by dish or by "
+"ingredient."
+msgstr ""
+"Coquus enseña las recetas que guardas en un servidor de Coquus, con sus "
+"ingredientes y sus pasos, y te deja encontrar la que buscas por plato o por "
+"ingrediente."
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:14
+msgid "Features:"
+msgstr "Características:"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:16
+msgid "Browse by category or tag and keep your favorites together"
+msgstr ""
+"Recorre las recetas por categoría o por etiqueta y ten juntas tus favoritas"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:17
+msgid "Search by dish, by ingredient or by any word of the recipe"
+msgstr "Busca por plato, por ingrediente o por cualquier palabra de la receta"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:18
+msgid ""
+"Ingredients and steps side by side, or one below the other in a narrow window"
+msgstr ""
+"Los ingredientes y los pasos, uno al lado del otro o, en una ventana "
+"estrecha, uno debajo del otro"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:19
+msgid "Change the servings and every amount is recalculated"
+msgstr "Cambia las raciones y se recalculan todas las cantidades"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:20
+msgid ""
+"Cook one step at a time in large type, with timers that ring and a screen "
+"that stays on"
+msgstr ""
+"Cocina paso a paso en letra grande, con temporizadores que suenan y sin que "
+"se apague la pantalla"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:21
+msgid "Write new recipes and change, duplicate or delete the ones you have"
+msgstr "Escribe recetas nuevas y cambia, duplica o elimina las que tienes"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:22
+msgid "Find your recipes from the GNOME Activities overview"
+msgstr "Encuentra tus recetas desde la vista de actividades de GNOME"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:23
+msgid "See the photos of each recipe, and add, sort or remove them"
+msgstr "Mira las fotos de cada receta, y añádelas, ordénalas o quítalas"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:24
+msgid ""
+"Rate each recipe, write your own notes about it and note the days you cook it"
+msgstr ""
+"Valora cada receta, escribe tus notas sobre ella y apunta los días que la "
+"cocinas"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:25
+msgid "Manage the categories and the tags, if you administer the recipe book"
+msgstr "Gestiona las categorías y las etiquetas, si administras el recetario"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:26
+msgid "Print a recipe or save it as a PDF, and copy its list of ingredients"
+msgstr "Imprime una receta o guárdala en PDF, y copia su lista de ingredientes"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:27
+msgid ""
+"Everything works without a connection: read all your recipes and change "
+"them, and the changes are sent later"
+msgstr ""
+"Todo funciona sin conexión: lee todas tus recetas y cámbialas, que los "
+"cambios se envían después"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:28
+msgid ""
+"Sign in through your browser; the session is stored in the system keyring"
+msgstr "Inicia la sesión en tu navegador; se guarda en el llavero del sistema"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:61
+msgid "A recipe can now be exported as a PDF sheet."
+msgstr "Ya puedes exportar una receta como una ficha en PDF."
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:63
+msgid "“Export as PDF” in the recipe menu saves a laid-out sheet with the photo, the ingredients, the steps and your notes, with the amounts you are viewing"
+msgstr "«Exportar en PDF», en el menú de la receta, guarda una ficha maquetada con la foto, los ingredientes, los pasos y tus notas, con las cantidades que estés viendo"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:69
+msgid "You can now report a recipe that should not be in the recipe book."
+msgstr "Ya puedes denunciar una receta que no debería estar en el recetario."
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:71
+msgid ""
+"“Report” in the menu of other people’s recipes lets you report the recipe or "
+"its author, in your browser"
+msgstr ""
+"«Denunciar», en el menú de las recetas de otras personas, permite denunciar "
+"la receta o a quien la escribió, en el navegador"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:77
+msgid ""
+"Administrators can now reach the accounts of the recipe book from the main "
+"menu."
+msgstr ""
+"Quien administra llega ahora a las cuentas del recetario desde el menú "
+"principal."
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:79
+msgid ""
+"“Manage Users” opens the page where accounts are created, in your browser"
+msgstr ""
+"«Gestionar los usuarios» abre en el navegador la página donde se crean las "
+"cuentas"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:85
+msgid "You can now delete your data without closing your account."
+msgstr "Ya puedes borrar tus datos sin cerrar la cuenta."
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:87
+msgid ""
+"In Preferences, “Delete My Data” opens the page where you choose what to "
+"delete, and confirm it with your password"
+msgstr ""
+"En Preferencias, «Borrar mis datos» abre la página donde eliges qué borrar y "
+"lo confirmas con tu contraseña"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:93
+msgid "Coquus now opens with a home page, and has a new icon."
+msgstr "Coquus se abre ahora con una página de inicio y estrena icono."
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:95
+msgid "The home page shows your favorites and the latest recipes"
+msgstr "La página de inicio enseña tus favoritas y las últimas recetas"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:96
+msgid "Recipes can be shown in a compact list, to see more of them at once"
+msgstr ""
+"Las recetas se pueden ver en una lista compacta, para que quepan más a la vez"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:97
+msgid "The buttons of what you have noted about a recipe are more discreet"
+msgstr "Los botones de lo que has apuntado de una receta son más discretos"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:103
+msgid ""
+"Recetas is now called Coquus. Your recipes, your session and your settings "
+"stay as they were."
+msgstr ""
+"Recetas ahora se llama Coquus. Tus recetas, tu sesión y tus ajustes siguen "
+"como estaban."
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:105
+msgid "The average rating of a recipe is updated as soon as you rate it"
+msgstr "La valoración media de una receta se actualiza en cuanto la valoras"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:106
+msgid "Cooking a recipe twice on the same day is counted only once"
+msgstr "Cocinar una receta dos veces el mismo día cuenta una sola vez"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:107
+msgid "The latest recipes appear in the same order as on the web"
+msgstr "Las últimas recetas salen en el mismo orden que en la web"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:113
+msgid ""
+"The whole recipe book is now on your computer, and everything works without "
+"a connection."
+msgstr ""
+"El recetario entero está ahora en tu equipo, y todo funciona sin conexión."
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:115
+msgid ""
+"Read, search and cook any recipe without a connection, even the ones you "
+"have never opened"
+msgstr ""
+"Lee, busca y cocina cualquier receta sin conexión, aunque no la hayas "
+"abierto nunca"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:116
+msgid ""
+"Create, edit, rate or delete recipes at any time: the changes are sent as "
+"soon as there is a connection"
+msgstr ""
+"Crea, edita, valora o elimina recetas en cualquier momento: los cambios se "
+"envían en cuanto hay conexión"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:117
+msgid ""
+"If someone else has changed the same recipe, you choose which one to keep, "
+"or keep both"
+msgstr ""
+"Si otra persona ha cambiado la misma receta, eliges con cuál te quedas, o "
+"con las dos"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:118
+msgid "What others change shows up on its own, and lists open at once"
+msgstr ""
+"Lo que cambian los demás aparece solo, y los listados se abren al momento"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:124
+msgid ""
+"Photos can be seen up close, and the whole application has been reviewed "
+"against the GNOME guidelines."
+msgstr ""
+"Las fotos se pueden ver de cerca, y toda la aplicación está repasada contra "
+"las guías de GNOME."
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:126
+msgid ""
+"Zoom in on a photo with the wheel, by pinching, with a double click or with "
+"the keyboard, and drag it to look around"
+msgstr ""
+"Acerca una foto con la rueda, con un pellizco, con doble clic o con el "
+"teclado, y arrástrala para recorrerla"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:127
+msgid ""
+"Undo with Ctrl + Z after deleting a recipe or removing it from your favorites"
+msgstr ""
+"Deshaz con Ctrl + Z después de eliminar una receta o de quitarla de favoritas"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:128
+msgid "Show or hide the ingredients with F9 while cooking"
+msgstr "Muestra u oculta los ingredientes con F9 mientras cocinas"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:129
+msgid "Hold Alt to jump to any field of the editor and of the preferences"
+msgstr ""
+"Mantén pulsada Alt para ir a cualquier campo del editor y de las preferencias"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:130
+msgid "Buttons cannot be pressed until there is something to save"
+msgstr "Los botones no se pueden pulsar hasta que haya algo que guardar"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:131
+msgid "With very large text, nothing is cut off any more"
+msgstr "Con la letra muy grande ya no se corta nada"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:137
+msgid "Coquus is easier to use with the keyboard and with a screen reader."
+msgstr ""
+"Coquus es más fácil de usar con el teclado y con un lector de pantalla."
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:139
+msgid "Tab leaves the list of recipes, and the arrow keys move through it"
+msgstr ""
+"El tabulador sale del listado de recetas, y por él se va con las flechas"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:140
+msgid ""
+"A screen reader says what is known about a recipe, each step, the timers and "
+"the photos"
+msgstr ""
+"Un lector de pantalla dice lo que se sabe de una receta, cada paso, los "
+"temporizadores y las fotos"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:141
+msgid "With reduced motion, steps and photos no longer slide"
+msgstr "Con el movimiento reducido, los pasos y las fotos ya no se deslizan"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:147
+msgid "Your recipes can now be found without opening Coquus."
+msgstr "Tus recetas ya se pueden encontrar sin abrir Coquus."
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:149
+msgid ""
+"Type in the Activities overview and the recipes that match show up there"
+msgstr "Escribe en la vista de actividades y ahí salen las recetas que casan"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:150
+msgid ""
+"Choosing one opens it; without a connection, it finds the ones you have "
+"already seen"
+msgstr "Al elegir una, se abre; sin conexión encuentra las que ya has visto"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:156
+msgid "Photos arrive on the desktop."
+msgstr "Las fotos llegan al escritorio."
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:158
+msgid ""
+"The recipe shows all its photos, and a viewer to see them whole, one by one"
+msgstr ""
+"La ficha enseña todas sus fotos, y un visor para verlas enteras, una a una"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:159
+msgid ""
+"Add photos from the editor: choose them, drop them on the window or paste "
+"them"
+msgstr ""
+"Añade fotos desde el editor: elígelas, suéltalas en la ventana o pégalas"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:160
+msgid ""
+"Drag them to sort them (the first one is the cover) and say what each one "
+"shows"
+msgstr ""
+"Arrástralas para ordenarlas (la primera es la portada) y di qué se ve en "
+"cada una"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:166
+msgid "Each recipe now keeps what you think of it."
+msgstr "Cada receta guarda ya lo que opinas de ella."
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:168
+msgid ""
+"Rate a recipe from one to five stars, and see the average of everyone who "
+"has rated it"
+msgstr ""
+"Valora una receta con una a cinco estrellas, y mira la media de quienes la "
+"han valorado"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:169
+msgid ""
+"Write your own notes about it: only you can see them, and they are printed "
+"with the recipe"
+msgstr ""
+"Escribe tus notas sobre ella: solo las ves tú, y se imprimen con la receta"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:170
+msgid ""
+"Note that you have cooked it today, from the recipe or when you finish "
+"cooking"
+msgstr ""
+"Apunta que la has cocinado hoy, desde la ficha o al terminar de cocinar"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:171
+msgid "The cards show the average rating"
+msgstr "Las tarjetas enseñan la valoración media"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:177
+msgid ""
+"Categories and tags can now be managed here by those who administer the "
+"recipe book."
+msgstr ""
+"Quien administra el recetario ya puede gestionar aquí las categorías y las "
+"etiquetas."
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:179
+msgid "Add a category, rename it, change its icon, or drag it to another place"
+msgstr ""
+"Añade una categoría, cámbiale el nombre o el icono, o arrástrala a otro sitio"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:180
+msgid "Rename or delete a tag"
+msgstr "Cambia el nombre de una etiqueta, o elimínala"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:181
+msgid "The sidebar and the recipes show the change right away"
+msgstr "La barra lateral y las recetas enseñan el cambio al momento"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:187
+msgid "Recipes can now be written here too."
+msgstr "Las recetas ya se pueden escribir también aquí."
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:189
+msgid ""
+"Add a recipe, or change one: its ingredients and steps are written one per "
+"row and reordered by dragging"
+msgstr ""
+"Añade una receta, o cambia una: sus ingredientes y sus pasos se escriben uno "
+"por fila y se ordenan arrastrando"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:190
+msgid ""
+"Paste a whole list of ingredients or steps and each line goes to its own row"
+msgstr ""
+"Pega una lista entera de ingredientes o de pasos y cada línea va a su fila"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:191
+msgid "Duplicate a recipe, or delete it and undo it right afterwards"
+msgstr "Duplica una receta, o elimínala y deshazlo justo después"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:192
+msgid "Nothing is lost by accident: leaving with changes asks first"
+msgstr "Nada se pierde sin querer: al salir con cambios se pregunta antes"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:198
+msgid "Recipes can now leave the screen."
+msgstr "Las recetas ya pueden salir de la pantalla."
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:200
+msgid "Print a recipe, or save it as a PDF, with the servings you have chosen"
+msgstr ""
+"Imprime una receta, o guárdala en PDF, con las raciones que hayas elegido"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:201
+msgid "Copy the list of ingredients to paste it anywhere"
+msgstr "Copia la lista de ingredientes para pegarla donde quieras"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:202
+msgid "The ingredients keep their place next to a very long step"
+msgstr "Los ingredientes conservan su sitio al lado de un paso muy largo"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:208
+msgid "Coquus is now ready for the kitchen."
+msgstr "Coquus ya sirve para cocinar."
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:210
+msgid "Change the servings and the amounts of the ingredients are recalculated"
+msgstr "Cambia las raciones y se recalculan las cantidades de los ingredientes"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:211
+msgid "Check off the ingredients and the steps as you go"
+msgstr "Marca los ingredientes y los pasos según los vayas haciendo"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:212
+msgid ""
+"Cooking mode: one step at a time, in large type and without the screen "
+"turning off"
+msgstr ""
+"Modo cocina: un paso cada vez, en letra grande y sin que se apague la "
+"pantalla"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:213
+msgid ""
+"Timers for the times mentioned in the steps, or any other, that ring when "
+"they end"
+msgstr ""
+"Temporizadores para los tiempos que dicen los pasos, o para cualquier otro, "
+"que suenan al acabar"
+
+#: data/com.jamonete.Recetas.metainfo.xml.in:219
+msgid "First version: your recipes on the desktop, to browse, search and read."
+msgstr ""
+"Primera versión: tus recetas en el escritorio, para recorrerlas, buscarlas y "
+"leerlas."
+
+#: data/resources/ui/shortcuts-dialog.ui:7
+msgid "General"
+msgstr "General"
+
+#: data/resources/ui/shortcuts-dialog.ui:10 src/widgets/recipe_list.rs:83
+#: src/widgets/recipe_list.rs:358
+msgid "Search"
+msgstr "Buscar"
+
+#: data/resources/ui/shortcuts-dialog.ui:16 src/widgets/editor_page.rs:141
+#: src/widgets/sidebar.rs:101
+msgid "New Recipe"
+msgstr "Nueva receta"
+
+#: data/resources/ui/shortcuts-dialog.ui:22
+msgid "Refresh"
+msgstr "Actualizar"
+
+#: data/resources/ui/shortcuts-dialog.ui:28
+msgid "Undo"
+msgstr "Deshacer"
+
+#: data/resources/ui/shortcuts-dialog.ui:34
+msgid "Preferences"
+msgstr "Preferencias"
+
+#: data/resources/ui/shortcuts-dialog.ui:40 src/widgets/login_page.rs:91
+#: src/widgets/sidebar.rs:110
+msgid "Main Menu"
+msgstr "Menú principal"
+
+#: data/resources/ui/shortcuts-dialog.ui:46
+msgid "Keyboard Shortcuts"
+msgstr "Atajos del teclado"
+
+#: data/resources/ui/shortcuts-dialog.ui:52
+msgid "Close Window"
+msgstr "Cerrar la ventana"
+
+#: data/resources/ui/shortcuts-dialog.ui:58
+msgid "Quit"
+msgstr "Salir"
+
+#: data/resources/ui/shortcuts-dialog.ui:66 src/widgets/recipe_page.rs:743
+msgid "Recipe"
+msgstr "Receta"
+
+#: data/resources/ui/shortcuts-dialog.ui:69
+msgid "Back to the List"
+msgstr "Volver al listado"
+
+#: data/resources/ui/shortcuts-dialog.ui:75
+msgid "Add to Favorites or Remove"
+msgstr "Marcar como favorita o quitarla"
+
+#: data/resources/ui/shortcuts-dialog.ui:81
+msgid "Cook"
+msgstr "Cocinar"
+
+#: data/resources/ui/shortcuts-dialog.ui:87
+msgid "Edit"
+msgstr "Editar"
+
+#: data/resources/ui/shortcuts-dialog.ui:93
+msgid "Print"
+msgstr "Imprimir"
+
+#: data/resources/ui/shortcuts-dialog.ui:99
+msgid "Copy Ingredients"
+msgstr "Copiar los ingredientes"
+
+#: data/resources/ui/shortcuts-dialog.ui:107 src/widgets/preferences.rs:47
+msgid "Cooking Mode"
+msgstr "Modo cocina"
+
+#: data/resources/ui/shortcuts-dialog.ui:110
+msgid "Next Step"
+msgstr "Paso siguiente"
+
+#: data/resources/ui/shortcuts-dialog.ui:116
+msgid "Previous Step"
+msgstr "Paso anterior"
+
+#: data/resources/ui/shortcuts-dialog.ui:122
+msgid "Show or Hide the Ingredients"
+msgstr "Mostrar u ocultar los ingredientes"
+
+#: data/resources/ui/shortcuts-dialog.ui:128 src/widgets/cook_page.rs:423
+msgid "Full Screen"
+msgstr "Pantalla completa"
+
+#: data/resources/ui/shortcuts-dialog.ui:134
+msgid "Leave the Cooking Mode"
+msgstr "Salir del modo cocina"
+
+#: data/resources/ui/shortcuts-dialog.ui:142 src/widgets/editor_page.rs:235
+#: src/widgets/editor_page.rs:853
+msgid "Photos"
+msgstr "Fotos"
+
+#: data/resources/ui/shortcuts-dialog.ui:145 src/widgets/photo_viewer.rs:210
+msgid "Next Photo"
+msgstr "Foto siguiente"
+
+#: data/resources/ui/shortcuts-dialog.ui:151 src/widgets/photo_viewer.rs:209
+msgid "Previous Photo"
+msgstr "Foto anterior"
+
+#: data/resources/ui/shortcuts-dialog.ui:157 src/widgets/photo_viewer.rs:283
+msgid "Zoom In"
+msgstr "Acercar"
+
+#: data/resources/ui/shortcuts-dialog.ui:163 src/widgets/photo_viewer.rs:282
+msgid "Zoom Out"
+msgstr "Alejar"
+
+#: data/resources/ui/shortcuts-dialog.ui:169
+msgid "Whole Photo"
+msgstr "Foto entera"
+
+#: data/resources/ui/shortcuts-dialog.ui:177
+msgid "Editor"
+msgstr "Editor"
+
+#: data/resources/ui/shortcuts-dialog.ui:180
+msgid "Save"
+msgstr "Guardar"
+
+#: data/resources/ui/shortcuts-dialog.ui:186
+msgid "Next Row"
+msgstr "Fila siguiente"
+
+#: data/resources/ui/shortcuts-dialog.ui:192
+msgid "Move the Row Up"
+msgstr "Subir la fila"
+
+#: data/resources/ui/shortcuts-dialog.ui:198
+msgid "Move the Row Down"
+msgstr "Bajar la fila"
+
+#: data/resources/ui/shortcuts-dialog.ui:204
+msgid "Paste Photos"
+msgstr "Pegar fotos"
+
+#: data/resources/ui/shortcuts-dialog.ui:210
+msgid "Leave the Editor"
+msgstr "Salir del editor"
+
+#. Translators: Replace "translator-credits" with your name/username, and optionally an email or URL.
+#: src/application.rs:261
+msgid "translator-credits"
+msgstr "Jaime Torres de la Cruz"
+
+#: src/application.rs:275
+msgid "Icons of the Categories"
+msgstr "Iconos de las categorías"
+
+#. Translators: {recipe} is the title of a recipe and {reason} what the server says, for example "You cannot do that."
+#: src/client.rs:400
+#, rust-format
+msgid "A change in “{recipe}” was undone: {reason}"
+msgstr "Se ha deshecho un cambio en «{recipe}»: {reason}"
+
+#: src/i18n.rs:21 src/widgets/catalogs_dialog.rs:480
+#, rust-format
+msgid "{n} recipe"
+msgid_plural "{n} recipes"
+msgstr[0] "{n} receta"
+msgstr[1] "{n} recetas"
+
+#: src/i18n.rs:25
+#, rust-format
+msgid "{n} serving"
+msgid_plural "{n} servings"
+msgstr[0] "{n} ración"
+msgstr[1] "{n} raciones"
+
+#. Translators: a duration in minutes, for example "45 min". The space is a narrow no-break one (U+202F).
+#: src/i18n.rs:35
+#, rust-format
+msgid "{m} min"
+msgstr "{m} min"
+
+#. Translators: a duration in whole hours, for example "2 h".
+#: src/i18n.rs:37
+#, rust-format
+msgid "{h} h"
+msgstr "{h} h"
+
+#. Translators: a duration in hours and minutes, for example "1 h 20 min".
+#: src/i18n.rs:39
+#, rust-format
+msgid "{h} h {m} min"
+msgstr "{h} h {m} min"
+
+#: src/i18n.rs:59
+#, rust-format
+msgid "{prep} of preparation and {cook} of cooking"
+msgstr "{prep} de preparación y {cook} de cocción"
+
+#. Translators: a duration in seconds, for example "30 s".
+#: src/i18n.rs:70
+#, rust-format
+msgid "{s} s"
+msgstr "{s} s"
+
+#. / Dónde se puso un temporizador: «Paso 2 · Arroz con leche».
+#. Translators: where a timer was set, for example "Step 2 · Rice pudding".
+#: src/i18n.rs:85
+#, rust-format
+msgid "Step {n} · {recipe}"
+msgstr "Paso {n} · {recipe}"
+
+#. Translators: how a whole day is written, see `man strftime`. For example "%e de %B de %Y".
+#: src/i18n.rs:102
+msgid "%e %B %Y"
+msgstr "%e de %B de %Y"
+
+#: src/i18n.rs:121
+msgctxt "difficulty"
+msgid "Easy"
+msgstr "Fácil"
+
+#: src/i18n.rs:122
+msgctxt "difficulty"
+msgid "Medium"
+msgstr "Media"
+
+#: src/i18n.rs:123
+msgctxt "difficulty"
+msgid "Hard"
+msgstr "Difícil"
+
+#: src/i18n.rs:131
+msgid "The server cannot be reached. Check your connection and try again."
+msgstr ""
+"No se puede llegar al servidor. Comprueba la conexión y vuelve a intentarlo."
+
+#: src/i18n.rs:133
+msgid ""
+"The identity of the server could not be verified, so nothing has been sent "
+"to it"
+msgstr ""
+"No se ha podido comprobar la identidad del servidor, así que no se le ha "
+"enviado nada"
+
+#: src/i18n.rs:137
+msgid "The server is having problems. Try again later."
+msgstr "El servidor tiene problemas. Vuelve a intentarlo más tarde."
+
+#: src/i18n.rs:138
+msgid "Something went wrong. Try again."
+msgstr "Algo ha fallado. Vuelve a intentarlo."
+
+#: src/kitchen.rs:197
+msgid "A timer is running"
+msgstr "Hay un temporizador en marcha"
+
+#: src/kitchen.rs:253 src/widgets/timer_bar.rs:342 src/widgets/timer_bar.rs:368
+msgid "Time’s Up!"
+msgstr "¡Tiempo!"
+
+#: src/kitchen.rs:258 src/widgets/timer_bar.rs:305
+msgid "One More Minute"
+msgstr "Un minuto más"
+
+#: src/kitchen.rs:259 src/widgets/timer_bar.rs:311
+msgid "Stop"
+msgstr "Parar"
+
+#. Translators: {times} is for example "× 2".
+#: src/print.rs:107
+#, rust-format
+msgid "Amounts {times}"
+msgstr "Cantidades {times}"
+
+#: src/print.rs:128 src/widgets/personal_panel.rs:87
+#: src/widgets/personal_panel.rs:267
+msgid "Your Notes"
+msgstr "Tus notas"
+
+#: src/print.rs:137 src/widgets/cook_page.rs:144 src/widgets/editor_page.rs:237
+#: src/widgets/ingredient_list.rs:66
+msgid "Ingredients"
+msgstr "Ingredientes"
+
+#. Translators: {times} is for example "× 2".
+#: src/print.rs:159 src/widgets/ingredient_list.rs:175
+#, rust-format
+msgid "Lines with “{times}” could not be recalculated: multiply them yourself"
+msgstr "Las líneas con «{times}» no se han podido recalcular: multiplícalas tú"
+
+#: src/print.rs:164 src/widgets/editor_page.rs:238 src/widgets/step_list.rs:60
+msgid "Preparation"
+msgstr "Preparación"
+
+#: src/print.rs:166 src/widgets/step_list.rs:83
+msgid "Any amounts mentioned in the steps are those of the original recipe"
+msgstr ""
+"Las cantidades que aparezcan en los pasos son las de la receta original"
+
+#. Translators: the footer of a printed page, for example "Rice pudding · 1 of 2".
+#: src/print.rs:332
+#, rust-format
+msgid "{recipe} · {n} of {total}"
+msgstr "{recipe} · {n} de {total}"
+
+#: src/release_notes.rs:42
+#, rust-format
+msgid "Version {}"
+msgstr "Versión {}"
+
+#: src/ringer.rs:48
+msgid "A timer is ringing"
+msgstr "Está sonando un temporizador"
+
+#. El título de lo que se esté viendo es también el de la ventana
+#. Hasta que se sepa cómo se llama: abierta desde fuera puede no estar en la copia local
+#: src/widgets/browser.rs:109 src/widgets/browser.rs:140
+#: src/widgets/recipe_page.rs:291
+msgid "Recipes"
+msgstr "Recetas"
+
+#: src/widgets/browser.rs:322
+msgid "Enjoy your meal!"
+msgstr "¡Que aproveche!"
+
+#: src/widgets/browser.rs:324
+msgid "_Note It as Cooked"
+msgstr "_Apuntar que la he cocinado"
+
+#: src/widgets/browser.rs:405
+msgid "Recipe created"
+msgstr "Receta creada"
+
+#: src/widgets/browser.rs:405
+msgid "Recipe saved"
+msgstr "Receta guardada"
+
+#: src/widgets/browser.rs:406
+msgid "Saved: it will be sent later"
+msgstr "Guardada: se enviará más tarde"
+
+#. Con más tiempo que un aviso cualquiera: es la única ocasión de arrepentirse
+#: src/widgets/browser.rs:435
+msgid "Recipe deleted"
+msgstr "Receta eliminada"
+
+#: src/widgets/browser.rs:452
+msgid "Saved as another recipe"
+msgstr "Guardada como otra receta"
+
+#: src/widgets/browser.rs:502
+msgid "Finish what you are doing to open another recipe"
+msgstr "Termina lo que estás haciendo para abrir otra receta"
+
+#: src/widgets/catalogs_dialog.rs:48
+msgid "_Categories"
+msgstr "_Categorías"
+
+#: src/widgets/catalogs_dialog.rs:50
+msgid "Each recipe has one. Drag them to change their order."
+msgstr "Cada receta tiene una. Arrástralas para cambiar su orden."
+
+#: src/widgets/catalogs_dialog.rs:53
+msgid "_Tags"
+msgstr "_Etiquetas"
+
+#: src/widgets/catalogs_dialog.rs:55
+msgid ""
+"A recipe can have several. The ones no recipe uses are not shown in the "
+"sidebar."
+msgstr ""
+"Una receta puede tener varias. Las que no usa ninguna receta no salen en la "
+"barra lateral."
+
+#: src/widgets/catalogs_dialog.rs:58
+msgid "Categories and Tags"
+msgstr "Categorías y etiquetas"
+
+#: src/widgets/catalogs_dialog.rs:97
+msgid "_New Category"
+msgstr "_Nueva categoría"
+
+#: src/widgets/catalogs_dialog.rs:105 src/widgets/editor_page.rs:484
+msgid "New T_ag"
+msgstr "Nue_va etiqueta"
+
+#: src/widgets/catalogs_dialog.rs:146 src/widgets/preferences.rs:54
+msgid "Name"
+msgstr "Nombre"
+
+#: src/widgets/catalogs_dialog.rs:149 src/widgets/catalogs_dialog.rs:461
+#: src/widgets/editor_page.rs:211 src/widgets/editor_page.rs:691
+#: src/widgets/editor_page.rs:1299 src/widgets/personal_panel.rs:299
+#: src/widgets/recipe_page.rs:509 src/window.rs:384
+msgid "_Cancel"
+msgstr "_Cancelar"
+
+#: src/widgets/catalogs_dialog.rs:149
+msgid "_Rename"
+msgstr "_Cambiar"
+
+#: src/widgets/catalogs_dialog.rs:184 src/widgets/editor_rows.rs:325
+msgid "Row Menu"
+msgstr "Menú de la fila"
+
+#: src/widgets/catalogs_dialog.rs:234
+msgid "Rename Category"
+msgstr "Cambiar el nombre de la categoría"
+
+#: src/widgets/catalogs_dialog.rs:262 src/widgets/catalogs_dialog.rs:418
+msgid "No recipe has it"
+msgstr "No la tiene ninguna receta"
+
+#: src/widgets/catalogs_dialog.rs:266
+#, rust-format
+msgid "The recipe that has it will be left without a category"
+msgid_plural "The {n} recipes that have it will be left without a category"
+msgstr[0] "La receta que la tiene se quedará sin categoría"
+msgstr[1] "Las {n} recetas que la tienen se quedarán sin categoría"
+
+#: src/widgets/catalogs_dialog.rs:287 src/widgets/catalogs_dialog.rs:435
+msgid "_Rename…"
+msgstr "_Cambiar el nombre…"
+
+#: src/widgets/catalogs_dialog.rs:288 src/widgets/editor_rows.rs:319
+msgid "Move _Up"
+msgstr "_Subir"
+
+#: src/widgets/catalogs_dialog.rs:289 src/widgets/editor_rows.rs:320
+msgid "Move _Down"
+msgstr "_Bajar"
+
+#: src/widgets/catalogs_dialog.rs:290 src/widgets/catalogs_dialog.rs:436
+#: src/widgets/recipe_page.rs:175
+msgid "De_lete…"
+msgstr "E_liminar…"
+
+#: src/widgets/catalogs_dialog.rs:304 src/widgets/editor_rows.rs:193
+msgid "Drag to Reorder"
+msgstr "Arrastra para ordenar"
+
+#: src/widgets/catalogs_dialog.rs:311
+msgid "Change the Icon"
+msgstr "Cambiar el icono"
+
+#: src/widgets/catalogs_dialog.rs:354
+msgid "Appetizers"
+msgstr "Aperitivos"
+
+#: src/widgets/catalogs_dialog.rs:355
+msgid "First Courses"
+msgstr "Primeros platos"
+
+#: src/widgets/catalogs_dialog.rs:356
+msgid "Meat"
+msgstr "Carnes"
+
+#: src/widgets/catalogs_dialog.rs:357
+msgid "Fish"
+msgstr "Pescados"
+
+#: src/widgets/catalogs_dialog.rs:358
+msgid "Desserts"
+msgstr "Dulces"
+
+#: src/widgets/catalogs_dialog.rs:359
+msgid "Drinks"
+msgstr "Bebidas"
+
+#: src/widgets/catalogs_dialog.rs:360
+msgid "Sauces"
+msgstr "Salsas"
+
+#: src/widgets/catalogs_dialog.rs:361
+msgid "Side Dishes"
+msgstr "Guarniciones"
+
+#: src/widgets/catalogs_dialog.rs:362
+msgid "Other"
+msgstr "Otra"
+
+#: src/widgets/catalogs_dialog.rs:401
+msgid "Rename Tag"
+msgstr "Cambiar el nombre de la etiqueta"
+
+#: src/widgets/catalogs_dialog.rs:422
+#, rust-format
+msgid "The recipe that has it will lose it"
+msgid_plural "The {n} recipes that have it will lose it"
+msgstr[0] "La receta que la tiene la perderá"
+msgstr[1] "Las {n} recetas que la tienen la perderán"
+
+#. Translators: {title} is the title of a recipe.
+#: src/widgets/catalogs_dialog.rs:459 src/widgets/recipe_page.rs:507
+#, rust-format
+msgid "Delete “{title}”?"
+msgstr "¿Eliminar «{title}»?"
+
+#: src/widgets/catalogs_dialog.rs:461 src/widgets/recipe_page.rs:509
+msgid "_Delete"
+msgstr "_Eliminar"
+
+#: src/widgets/cook_page.rs:80
+msgid "Cooking a recipe"
+msgstr "Se está cocinando una receta"
+
+#: src/widgets/cook_page.rs:214
+msgid "_Previous"
+msgstr "_Anterior"
+
+#: src/widgets/cook_page.rs:305
+msgid "_Finish"
+msgstr "_Terminar"
+
+#: src/widgets/cook_page.rs:305
+msgid "_Next"
+msgstr "_Siguiente"
+
+#: src/widgets/cook_page.rs:420
+msgid "Leave Full Screen"
+msgstr "Salir de la pantalla completa"
+
+#: src/widgets/cook_page.rs:429
+#, rust-format
+msgid "Step {n} of {total}"
+msgstr "Paso {n} de {total}"
+
+#: src/widgets/editor_page.rs:144
+msgid "Edit Recipe"
+msgstr "Editar receta"
+
+#. Translators: the title of the copy of a recipe.
+#: src/widgets/editor_page.rs:148
+#, rust-format
+msgid "{title} (copy)"
+msgstr "{title} (copia)"
+
+#: src/widgets/editor_page.rs:150
+msgid "Duplicate Recipe"
+msgstr "Duplicar receta"
+
+#: src/widgets/editor_page.rs:217 src/widgets/personal_panel.rs:300
+msgid "_Save"
+msgstr "_Guardar"
+
+#: src/widgets/editor_page.rs:234
+msgid "The first one is the cover. You can also drop them here or paste them."
+msgstr "La primera es la portada. También puedes soltarlas aquí o pegarlas."
+
+#: src/widgets/editor_page.rs:236
+msgid "One per row. A row like “For the dough:” starts a group."
+msgstr "Uno por fila. Una fila como «Para la masa:» abre un grupo."
+
+#. / Al buscar, el orden de partida no es el del título: es lo que más se parece.
+#: src/widgets/editor_page.rs:321 src/widgets/recipe_list.rs:409
+msgid "_Title"
+msgstr "_Título"
+
+#: src/widgets/editor_page.rs:333
+msgid "Descriptio_n"
+msgstr "_Descripción"
+
+#: src/widgets/editor_page.rs:371
+msgid "Categor_y"
+msgstr "Cat_egoría"
+
+#: src/widgets/editor_page.rs:381
+msgid "_Difficulty"
+msgstr "Dificu_ltad"
+
+#: src/widgets/editor_page.rs:382
+msgid "Not set"
+msgstr "Sin indicar"
+
+#: src/widgets/editor_page.rs:382
+msgid "Easy"
+msgstr "Fácil"
+
+#: src/widgets/editor_page.rs:382
+msgid "Medium"
+msgstr "Media"
+
+#: src/widgets/editor_page.rs:382
+msgid "Hard"
+msgstr "Difícil"
+
+#: src/widgets/editor_page.rs:404 src/widgets/ingredient_list.rs:103
+msgid "Se_rvings"
+msgstr "_Raciones"
+
+#: src/widgets/editor_page.rs:405
+msgid "Preparation ti_me"
+msgstr "Tie_mpo de preparación"
+
+#: src/widgets/editor_page.rs:406
+msgid "C_ooking time"
+msgstr "Tiempo de cocció_n"
+
+#: src/widgets/editor_page.rs:407 src/widgets/timer_bar.rs:149
+msgid "Minutes"
+msgstr "Minutos"
+
+#: src/widgets/editor_page.rs:432
+msgid "So_urce"
+msgstr "F_uente"
+
+#: src/widgets/editor_page.rs:448 src/widgets/editor_page.rs:689
+msgid "New Source"
+msgstr "Nueva fuente"
+
+#: src/widgets/editor_page.rs:480 src/widgets/editor_page.rs:497
+#: src/widgets/recipe_page.rs:730 src/widgets/sidebar.rs:194
+msgid "Tags"
+msgstr "Etiquetas"
+
+#: src/widgets/editor_page.rs:523
+msgid "Add _Ingredient"
+msgstr "Añadir _ingrediente"
+
+#: src/widgets/editor_page.rs:524
+msgid "Add _Group"
+msgstr "Añadir grup_o"
+
+#: src/widgets/editor_page.rs:528
+msgid "Add St_ep"
+msgstr "Añadir _paso"
+
+#: src/widgets/editor_page.rs:532
+msgid "Add _Photos…"
+msgstr "Añadir _fotos…"
+
+#: src/widgets/editor_page.rs:590
+msgid "No category"
+msgstr "Sin categoría"
+
+#: src/widgets/editor_page.rs:596
+msgid "No source"
+msgstr "Sin fuente"
+
+#: src/widgets/editor_page.rs:687
+msgid "Name or address"
+msgstr "Nombre o dirección"
+
+#: src/widgets/editor_page.rs:688
+msgid "The name of a person or of a book, or the address of a web page"
+msgstr ""
+"El nombre de una persona o de un libro, o la dirección de una página web"
+
+#: src/widgets/editor_page.rs:691
+msgid "_Add"
+msgstr "_Añadir"
+
+#: src/widgets/editor_page.rs:814
+msgid "Uploading…"
+msgstr "Subiendo…"
+
+#: src/widgets/editor_page.rs:860
+msgid "Add Photos"
+msgstr "Añadir fotos"
+
+#. / Añade los ficheros elegidos o soltados en la página.
+#: src/widgets/editor_page.rs:881
+msgid "it could not be read"
+msgstr "no se ha podido leer"
+
+#: src/widgets/editor_page.rs:923
+msgid "Pasted photo"
+msgstr "Foto pegada"
+
+#: src/widgets/editor_page.rs:924
+msgid "The image could not be pasted"
+msgstr "No se ha podido pegar la imagen"
+
+#. / Dice por qué no se añade una foto.
+#. Translators: {name} is a file name and {reason} why it was not added, for example "it is not a JPEG, PNG or WebP photo".
+#: src/widgets/editor_page.rs:941
+#, rust-format
+msgid "“{name}” was not added: {reason}"
+msgstr "«{name}» no se ha añadido: {reason}"
+
+#: src/widgets/editor_page.rs:955
+msgid "it is not a JPEG, PNG or WebP photo"
+msgstr "no es una foto en JPEG, PNG o WebP"
+
+#: src/widgets/editor_page.rs:958
+msgid "it is larger than 25 MB"
+msgstr "ocupa más de 25 MB"
+
+#: src/widgets/editor_page.rs:961
+msgid "a recipe can have 20 photos at most"
+msgstr "una receta puede tener 20 fotos como mucho"
+
+#: src/widgets/editor_page.rs:989
+msgid "photos need a connection"
+msgstr "hace falta conexión"
+
+#: src/widgets/editor_page.rs:1241
+msgid "Wait for the photos to finish uploading"
+msgstr "Espera a que terminen de subir las fotos"
+
+#: src/widgets/editor_page.rs:1247
+msgid "Give the recipe a title"
+msgstr "Ponle un título a la receta"
+
+#: src/widgets/editor_page.rs:1297
+msgid "If you save, what they have changed will be lost"
+msgstr "Si guardas, se perderá lo que haya cambiado"
+
+#: src/widgets/editor_page.rs:1298 src/widgets/unsaved.rs:48
+msgid "Someone Has Changed This Recipe"
+msgstr "Alguien ha cambiado esta receta"
+
+#: src/widgets/editor_page.rs:1299
+msgid "_Save Anyway"
+msgstr "_Guardar encima"
+
+#: src/widgets/editor_page.rs:1361 src/widgets/personal_panel.rs:333
+msgid "What you have written will be lost"
+msgstr "Se perderá lo que has escrito"
+
+#: src/widgets/editor_page.rs:1362 src/widgets/personal_panel.rs:334
+msgid "Discard Changes?"
+msgstr "¿Descartar los cambios?"
+
+#: src/widgets/editor_page.rs:1363 src/widgets/personal_panel.rs:335
+msgid "_Keep Editing"
+msgstr "_Seguir editando"
+
+#: src/widgets/editor_page.rs:1363 src/widgets/personal_panel.rs:335
+msgid "_Discard"
+msgstr "_Descartar"
+
+#: src/widgets/editor_rows.rs:208 src/widgets/timer_bar.rs:344
+#, rust-format
+msgid "Step {n}"
+msgstr "Paso {n}"
+
+#: src/widgets/editor_rows.rs:211
+msgid "Group, like “For the dough”"
+msgstr "Un grupo, como «Para la masa»"
+
+#: src/widgets/editor_rows.rs:211
+msgid "Group of ingredients"
+msgstr "Grupo de ingredientes"
+
+#: src/widgets/editor_rows.rs:214
+#, rust-format
+msgid "Ingredient {n}"
+msgstr "Ingrediente {n}"
+
+#: src/widgets/editor_rows.rs:215
+msgid "An ingredient, like “200 g of flour”"
+msgstr "Un ingrediente, como «200 g de harina»"
+
+#: src/widgets/editor_rows.rs:221
+#, rust-format
+msgid "What photo {n} shows"
+msgstr "Qué se ve en la foto {n}"
+
+#: src/widgets/editor_rows.rs:222
+msgid "What it shows, like “Fresh out of the oven”"
+msgstr "Qué se ve, como «Recién salido del horno»"
+
+#: src/widgets/editor_rows.rs:322 src/widgets/personal_panel.rs:146
+msgid "_Remove"
+msgstr "_Quitar"
+
+#: src/widgets/ingredient_list.rs:103
+msgid "_Amounts"
+msgstr "C_antidades"
+
+#. Translators: {servings} is an amount of servings, for example "4 servings".
+#: src/widgets/ingredient_list.rs:165
+#, rust-format
+msgid "The recipe is for {servings}"
+msgstr "La receta es para {servings}"
+
+#: src/widgets/login_page.rs:83 src/widgets/sidebar.rs:147
+msgid "_Keyboard Shortcuts"
+msgstr "_Atajos del teclado"
+
+#: src/widgets/login_page.rs:84 src/widgets/sidebar.rs:148
+msgid "_About Coquus"
+msgstr "Acerca _de Coquus"
+
+#: src/widgets/login_page.rs:107
+msgid "Server _Address"
+msgstr "_Dirección del servidor"
+
+#: src/widgets/login_page.rs:118
+msgid "_Sign In"
+msgstr "_Entrar"
+
+#: src/widgets/login_page.rs:145
+msgid "Your Recipe Book, Always at Hand"
+msgstr "Tu recetario, siempre a mano"
+
+#: src/widgets/login_page.rs:146
+msgid "Sign in to see your recipes and to search them by dish or by ingredient"
+msgstr "Entra para ver tus recetas y buscarlas por plato o por ingrediente"
+
+#: src/widgets/login_page.rs:153
+msgid "_Copy Link"
+msgstr "_Copiar el enlace"
+
+#: src/widgets/login_page.rs:159
+msgid "C_ancel"
+msgstr "C_ancelar"
+
+#: src/widgets/login_page.rs:169
+msgid "Continue in Your Browser"
+msgstr "Sigue en el navegador"
+
+#: src/widgets/login_page.rs:171
+msgid ""
+"Sign in on the page that has just opened. If it has not, copy the link and "
+"paste it in your browser."
+msgstr ""
+"Inicia la sesión en la página que se acaba de abrir. Si no se ha abierto, "
+"copia el enlace y pégalo en tu navegador."
+
+#: src/widgets/login_page.rs:182
+msgid "Link copied"
+msgstr "Enlace copiado"
+
+#: src/widgets/login_page.rs:215
+msgid "That is not the address of a server"
+msgstr "Esa no es la dirección de un servidor"
+
+#: src/widgets/login_page.rs:216
+msgid "The address must start with https"
+msgstr "La dirección tiene que empezar por https"
+
+#: src/widgets/login_page.rs:261
+msgid "You Can Go Back to Coquus"
+msgstr "Ya puedes volver a Coquus"
+
+#: src/widgets/login_page.rs:262
+msgid "You can close this page"
+msgstr "Puedes cerrar esta página"
+
+#. / Con qué nombre sale este equipo en las sesiones abiertas de la cuenta.
+#. Translators: the name of this device in the list of open sessions. {host} is the name of the computer.
+#: src/widgets/login_page.rs:310
+#, rust-format
+msgid "Coquus on {host}"
+msgstr "Coquus en {host}"
+
+#: src/widgets/login_page.rs:318
+msgid "You could not be signed in. Try again."
+msgstr "No se ha podido iniciar la sesión. Vuelve a intentarlo."
+
+#. Ha contestado algo que no es la API de Coquus
+#: src/widgets/login_page.rs:320 src/widgets/login_page.rs:321
+msgid "There is no Coquus server at that address"
+msgstr "En esa dirección no hay ningún servidor de Coquus"
+
+#: src/widgets/personal_panel.rs:76
+msgid "Add a _Note"
+msgstr "Añadir una _nota"
+
+#: src/widgets/personal_panel.rs:91
+msgid "Change Your Notes"
+msgstr "Cambiar tus notas"
+
+#: src/widgets/personal_panel.rs:118
+msgid "What You Have Noted"
+msgstr "Lo que tienes apuntado"
+
+#: src/widgets/personal_panel.rs:123 src/widgets/personal_panel.rs:212
+msgid "Your Rating"
+msgstr "Tu valoración"
+
+#: src/widgets/personal_panel.rs:169
+msgid "Coo_ked Today"
+msgstr "Cocinada _hoy"
+
+#. Translators: {average} is a number like 4.3, and {n} how many accounts have rated the recipe.
+#: src/widgets/personal_panel.rs:224
+#, rust-format
+msgid "Average: {average} ({n} rating)"
+msgid_plural "Average: {average} ({n} ratings)"
+msgstr[0] "Media: {average} ({n} valoración)"
+msgstr[1] "Media: {average} ({n} valoraciones)"
+
+#. Translators: {title} is the name of a recipe.
+#: src/widgets/personal_panel.rs:286
+#, rust-format
+msgid "About “{title}”. Only you can see them."
+msgstr "Sobre «{title}». Solo las ves tú."
+
+#: src/widgets/personal_panel.rs:395
+#, rust-format
+msgid "{n} star"
+msgid_plural "{n} stars"
+msgstr[0] "{n} estrella"
+msgstr[1] "{n} estrellas"
+
+#. Translators: {date} is a day, for example "3 December 2026".
+#: src/widgets/personal_panel.rs:403
+#, rust-format
+msgid "Last time, on {date}"
+msgstr "La última vez, el {date}"
+
+#: src/widgets/personal_panel.rs:405
+#, rust-format
+msgid "{n} time"
+msgid_plural "{n} times"
+msgstr[0] "{n} vez"
+msgstr[1] "{n} veces"
+
+#. / «2 de 5».
+#. Translators: which photo of a recipe is being shown, for example "2 of 5".
+#: src/widgets/photo_viewer.rs:59
+#, rust-format
+msgid "{n} of {total}"
+msgstr "{n} de {total}"
+
+#. / Cómo se llama una foto para quien no la ve: «Foto 2 de 5: recién salida del horno».
+#. Translators: the name of a photo for screen readers. {position} is, for example, "2 of 5".
+#: src/widgets/photo_viewer.rs:65
+#, rust-format
+msgid "Photo {position}"
+msgstr "Foto {position}"
+
+#: src/widgets/preferences.rs:22
+msgid "Follow system"
+msgstr "El del sistema"
+
+#: src/widgets/preferences.rs:22
+msgid "Light"
+msgstr "Claro"
+
+#: src/widgets/preferences.rs:22
+msgid "Dark"
+msgstr "Oscuro"
+
+#: src/widgets/preferences.rs:24
+msgid "St_yle"
+msgstr "_Estilo"
+
+#: src/widgets/preferences.rs:35
+msgid "Appearance"
+msgstr "Apariencia"
+
+#: src/widgets/preferences.rs:42
+msgid "_Full Screen"
+msgstr "_Pantalla completa"
+
+#: src/widgets/preferences.rs:44
+msgid "Fill the whole screen while cooking"
+msgstr "Ocupar toda la pantalla al cocinar"
+
+#: src/widgets/preferences.rs:53
+msgid "Account"
+msgstr "Cuenta"
+
+#: src/widgets/preferences.rs:55
+msgid "Email"
+msgstr "Correo"
+
+#: src/widgets/preferences.rs:73
+msgid "Server"
+msgstr "Servidor"
+
+#: src/widgets/preferences.rs:77
+msgid "_Manage Account"
+msgstr "_Gestionar la cuenta"
+
+#: src/widgets/preferences.rs:78
+msgid "Name, password and open sessions, in your browser"
+msgstr "Nombre, contraseña y sesiones abiertas, en el navegador"
+
+#: src/widgets/preferences.rs:83
+msgid "_Delete My Data"
+msgstr "_Borrar mis datos"
+
+#: src/widgets/preferences.rs:84
+msgid ""
+"Favorites, ratings, notes and, if you want, your recipes, without closing "
+"the account"
+msgstr ""
+"Favoritas, valoraciones, notas y, si quieres, tus recetas, sin cerrar la "
+"cuenta"
+
+#: src/widgets/preferences.rs:95 src/window.rs:352 src/window.rs:371
+msgid "_Sign Out"
+msgstr "_Cerrar sesión"
+
+#. Translators: read by screen readers. {title} is the name of a recipe.
+#: src/widgets/recipe_card.rs:116
+#, rust-format
+msgid "{title}, favorite"
+msgstr "{title}, favorita"
+
+#: src/widgets/recipe_card.rs:121
+#, rust-format
+msgid "rated {rating} out of 5"
+msgstr "valorada con {rating} sobre 5"
+
+#: src/widgets/recipe_list.rs:89
+msgid "Sort"
+msgstr "Ordenar"
+
+#: src/widgets/recipe_list.rs:93
+msgid "Compact List"
+msgstr "Lista compacta"
+
+#: src/widgets/recipe_list.rs:114
+msgid "Could Not Load the Recipes"
+msgstr "No se han podido cargar las recetas"
+
+#: src/widgets/recipe_list.rs:115 src/widgets/recipe_list.rs:208
+#: src/widgets/recipe_page.rs:616
+msgid "_Try Again"
+msgstr "_Reintentar"
+
+#: src/widgets/recipe_list.rs:198
+msgid "No connection: showing the saved recipes"
+msgstr "Sin conexión: se ven las recetas guardadas"
+
+#: src/widgets/recipe_list.rs:201
+#, rust-format
+msgid "No connection: {n} change will be sent later"
+msgid_plural "No connection: {n} changes will be sent later"
+msgstr[0] "Sin conexión: {n} cambio se enviará después"
+msgstr[1] "Sin conexión: {n} cambios se enviarán después"
+
+#. Translators: {title} is the title of a recipe.
+#: src/widgets/recipe_list.rs:214
+#, rust-format
+msgid "Someone else has also changed “{title}”"
+msgstr "Otra persona también ha cambiado «{title}»"
+
+#: src/widgets/recipe_list.rs:215
+#, rust-format
+msgid "Someone has deleted “{title}”, which you had changed"
+msgstr "Alguien ha eliminado «{title}», que habías cambiado"
+
+#: src/widgets/recipe_list.rs:216
+#, rust-format
+msgid "Your changes to “{title}” have not been saved"
+msgstr "Tus cambios en «{title}» no se han guardado"
+
+#: src/widgets/recipe_list.rs:218
+#, rust-format
+msgid "{n} recipe has changes that have not been saved"
+msgid_plural "{n} recipes have changes that have not been saved"
+msgstr[0] "{n} receta tiene cambios sin guardar"
+msgstr[1] "{n} recetas tienen cambios sin guardar"
+
+#: src/widgets/recipe_list.rs:224 src/widgets/recipe_page.rs:98
+msgid "Re_view…"
+msgstr "Re_visar…"
+
+#: src/widgets/recipe_list.rs:325 src/widgets/sidebar.rs:174
+msgid "Favorites"
+msgstr "Favoritas"
+
+#: src/widgets/recipe_list.rs:326
+msgid "Latest Recipes"
+msgstr "Últimas recetas"
+
+#: src/widgets/recipe_list.rs:409
+msgid "Most _Similar"
+msgstr "Más _parecidas"
+
+#: src/widgets/recipe_list.rs:412
+msgid "_Newest First"
+msgstr "Últimas _añadidas"
+
+#: src/widgets/recipe_list.rs:413
+msgid "_Best Rated"
+msgstr "_Mejor valoradas"
+
+#: src/widgets/recipe_list.rs:443
+msgid "A dish, an ingredient…"
+msgstr "Un plato, un ingrediente…"
+
+#. Translators: {section} is the name of a category, for example "Desserts".
+#: src/widgets/recipe_list.rs:445
+#, rust-format
+msgid "Search in {section}"
+msgstr "Buscar en {section}"
+
+#: src/widgets/recipe_list.rs:562
+msgid "No Recipes Found"
+msgstr "No hay ninguna receta así"
+
+#: src/widgets/recipe_list.rs:562
+msgid "Try a different search"
+msgstr "Prueba con otra búsqueda"
+
+#: src/widgets/recipe_list.rs:565
+msgid "No Favorites Yet"
+msgstr "Aún no tienes favoritas"
+
+#: src/widgets/recipe_list.rs:566
+msgid "Press the heart of a recipe and you will have it here"
+msgstr "Pulsa el corazón de una receta y la tendrás aquí"
+
+#: src/widgets/recipe_list.rs:568
+msgid "No Recipes Here"
+msgstr "Aquí no hay recetas"
+
+#: src/widgets/recipe_list.rs:569
+msgid "No Recipes Yet"
+msgstr "Todavía no hay recetas"
+
+#: src/widgets/recipe_list.rs:576
+msgid "Search in _All Recipes"
+msgstr "Buscar en _todas las recetas"
+
+#: src/widgets/recipe_list.rs:580
+msgid "_New Recipe"
+msgstr "_Nueva receta"
+
+#: src/widgets/recipe_page.rs:88
+msgid "Recipe Menu"
+msgstr "Menú de la receta"
+
+#: src/widgets/recipe_page.rs:101
+msgid "No connection"
+msgstr "Sin conexión"
+
+#: src/widgets/recipe_page.rs:102
+msgid "Your changes will be sent later"
+msgstr "Tus cambios se enviarán después"
+
+#: src/widgets/recipe_page.rs:166 src/widgets/unsaved.rs:34
+#: src/widgets/unsaved.rs:37
+msgid "_Edit"
+msgstr "_Editar"
+
+#: src/widgets/recipe_page.rs:166
+msgid "_Duplicate"
+msgstr "_Duplicar"
+
+#: src/widgets/recipe_page.rs:168
+msgid "_View Photos"
+msgstr "_Ver las fotos"
+
+#: src/widgets/recipe_page.rs:169
+msgid "_Print…"
+msgstr "_Imprimir…"
+
+#: src/widgets/recipe_page.rs:170
+msgid "E_xport as PDF…"
+msgstr "E_xportar en PDF…"
+
+#: src/widgets/recipe_page.rs:171
+msgid "_Copy Ingredients"
+msgstr "_Copiar los ingredientes"
+
+#: src/widgets/recipe_page.rs:175
+msgid "_Report…"
+msgstr "Den_unciar…"
+
+#: src/widgets/recipe_page.rs:188
+msgid "_Cook"
+msgstr "_Cocinar"
+
+#: src/widgets/recipe_page.rs:407
+msgid "Removed from favorites"
+msgstr "Quitada de favoritas"
+
+#: src/widgets/recipe_page.rs:428
+msgid "The recipe could not be printed"
+msgstr "No se ha podido imprimir la receta"
+
+#: src/widgets/recipe_page.rs:445
+msgid "PDF Documents"
+msgstr "Documentos PDF"
+
+#: src/widgets/recipe_page.rs:450
+msgid "Export as PDF"
+msgstr "Exportar en PDF"
+
+#. Fuera de la macro: `xgettext` no ve los textos que van dentro
+#: src/widgets/recipe_page.rs:459
+msgid "Recipe exported"
+msgstr "Receta exportada"
+
+#: src/widgets/recipe_page.rs:459
+msgid "The file could not be saved"
+msgstr "No se ha podido guardar el fichero"
+
+#: src/widgets/recipe_page.rs:495
+msgid "Ingredients copied"
+msgstr "Ingredientes copiados"
+
+#: src/widgets/recipe_page.rs:508
+msgid "You can undo it right afterwards"
+msgstr "Podrás deshacerlo justo después"
+
+#: src/widgets/recipe_page.rs:606
+msgid "This Recipe No Longer Exists"
+msgstr "Esta receta ya no existe"
+
+#: src/widgets/recipe_page.rs:613
+msgid "Could Not Load the Recipe"
+msgstr "No se ha podido cargar la receta"
+
+#: src/widgets/recipe_page.rs:641
+msgid "Someone else has also changed this recipe"
+msgstr "Otra persona también ha cambiado esta receta"
+
+#: src/widgets/recipe_page.rs:642
+msgid "Someone has deleted this recipe, which you had changed"
+msgstr "Alguien ha eliminado esta receta, que habías cambiado"
+
+#: src/widgets/recipe_page.rs:643
+msgid "Your changes to this recipe have not been saved"
+msgstr "Tus cambios en esta receta no se han guardado"
+
+#: src/widgets/recipe_page.rs:703
+msgid "Remove from Favorites"
+msgstr "Quitar de favoritas"
+
+#: src/widgets/recipe_page.rs:705
+msgid "Add to Favorites"
+msgstr "Añadir a favoritas"
+
+#: src/widgets/recipe_page.rs:721
+msgid "Time"
+msgstr "Tiempo"
+
+#: src/widgets/recipe_page.rs:722
+msgid "Servings"
+msgstr "Raciones"
+
+#: src/widgets/recipe_page.rs:723
+msgid "Difficulty"
+msgstr "Dificultad"
+
+#: src/widgets/recipe_page.rs:726
+msgid "Category"
+msgstr "Categoría"
+
+#: src/widgets/recipe_page.rs:729
+msgid "Source"
+msgstr "Fuente"
+
+#: src/widgets/recipe_page.rs:762
+msgid "This recipe has no ingredients or steps yet"
+msgstr "Esta receta todavía no tiene ingredientes ni pasos"
+
+#: src/widgets/shelf.rs:40
+msgid "See All"
+msgstr "Ver todas"
+
+#. Translators: read by screen readers. {section} is “Favorites” or “Latest Recipes”.
+#: src/widgets/shelf.rs:105
+#, rust-format
+msgid "See all: {section}"
+msgstr "Ver todas: {section}"
+
+#: src/widgets/sidebar.rs:136
+msgid "_Refresh"
+msgstr "Act_ualizar"
+
+#. Solo para quien administra: a los demás ni se les enseña
+#: src/widgets/sidebar.rs:138
+msgid "_Categories and Tags…"
+msgstr "_Categorías y etiquetas…"
+
+#: src/widgets/sidebar.rs:141
+msgid "Manage _Users"
+msgstr "Gestionar los _usuarios"
+
+#: src/widgets/sidebar.rs:146
+msgid "_Preferences"
+msgstr "_Preferencias"
+
+#: src/widgets/sidebar.rs:172
+msgid "Home"
+msgstr "Inicio"
+
+#: src/widgets/sidebar.rs:173
+msgid "All Recipes"
+msgstr "Todas las recetas"
+
+#: src/widgets/sidebar.rs:185
+msgid "Categories"
+msgstr "Categorías"
+
+#: src/widgets/step_list.rs:62
+msgid "_Uncheck All"
+msgstr "_Desmarcar todo"
+
+#: src/widgets/step_list.rs:114
+#, rust-format
+msgid "Step {n} done"
+msgstr "Paso {n} hecho"
+
+#: src/widgets/step_list.rs:117
+msgid "Mark as Done"
+msgstr "Marcar como hecho"
+
+#: src/widgets/timer_bar.rs:63
+msgid "Timer"
+msgstr "Temporizador"
+
+#. Si no, al abrirse se llamaría como todo lo que tiene dentro
+#: src/widgets/timer_bar.rs:73 src/widgets/timer_bar.rs:97
+msgid "Set Another Timer"
+msgstr "Poner otro temporizador"
+
+#: src/widgets/timer_bar.rs:150
+msgid "_Start"
+msgstr "_Empezar"
+
+#. Translators: short for minutes, after a number.
+#: src/widgets/timer_bar.rs:154
+msgid "min"
+msgstr "min"
+
+#: src/widgets/timer_bar.rs:157
+msgid "How Long?"
+msgstr "¿Cuánto tiempo?"
+
+#. Translators: {time} is a duration, for example "20 min".
+#: src/widgets/timer_bar.rs:248
+#, rust-format
+msgid "Set a Timer for {time}"
+msgstr "Poner un temporizador de {time}"
+
+#: src/widgets/timer_bar.rs:264
+msgid "_Timer"
+msgstr "Te_mporizador"
+
+#: src/widgets/timer_bar.rs:297
+msgid "Go to the Step"
+msgstr "Ir al paso"
+
+#. Translators: adds a minute to a timer.
+#: src/widgets/timer_bar.rs:304
+msgid "+1 min"
+msgstr "+1 min"
+
+#. Translators: {step} is for example "Step 2 · Rice pudding" and {time}, "5 min".
+#: src/widgets/timer_bar.rs:354
+#, rust-format
+msgid "{step}: {time} left"
+msgstr "{step}: quedan {time}"
+
+#: src/widgets/unsaved.rs:24
+msgid "_Discard My Changes"
+msgstr "_Descartar mis cambios"
+
+#: src/widgets/unsaved.rs:27
+msgid "Keep _Theirs"
+msgstr "Quedarme con la _suya"
+
+#: src/widgets/unsaved.rs:28
+msgid "Keep _Mine"
+msgstr "Quedarme con la _mía"
+
+#: src/widgets/unsaved.rs:29
+msgid "Keep _Both"
+msgstr "Quedarme con las _dos"
+
+#: src/widgets/unsaved.rs:31 src/widgets/unsaved.rs:37
+msgid "Save as a _New Recipe"
+msgstr "Guardar como receta _nueva"
+
+#: src/widgets/unsaved.rs:34
+msgid "_Discard Recipe"
+msgstr "_Descartar la receta"
+
+#: src/widgets/unsaved.rs:50
+#, rust-format
+msgid ""
+"“{title}” was changed by someone else before your changes were sent. If you "
+"keep both, yours is saved as another recipe."
+msgstr ""
+"Otra persona cambió «{title}» antes de que se enviaran tus cambios. Si te "
+"quedas con las dos, la tuya se guarda como otra receta."
+
+#: src/widgets/unsaved.rs:54
+msgid "Someone Has Deleted This Recipe"
+msgstr "Alguien ha eliminado esta receta"
+
+#: src/widgets/unsaved.rs:55
+#, rust-format
+msgid "“{title}” was deleted by someone else before your changes were sent"
+msgstr "Otra persona eliminó «{title}» antes de que se enviaran tus cambios"
+
+#: src/widgets/unsaved.rs:58
+msgid "Your Changes Have Not Been Saved"
+msgstr "Tus cambios no se han guardado"
+
+#: src/widgets/unsaved.rs:62
+#, rust-format
+msgid "The server has not accepted “{title}”: {reason}"
+msgstr "El servidor no ha aceptado «{title}»: {reason}"
+
+#: src/widgets/unsaved.rs:65
+#, rust-format
+msgid "The server has not accepted “{title}”"
+msgstr "El servidor no ha aceptado «{title}»"
+
+#: src/widgets/unsaved.rs:70
+msgid "Decide _Later"
+msgstr "Decidir más _tarde"
+
+#. Translators: the title of a recipe someone else has changed, when it is saved as another one.
+#: src/widgets/unsaved.rs:80
+#, rust-format
+msgid "{title} (mine)"
+msgstr "{title} (la mía)"
+
+#. / Un aviso con «Deshacer», que también se pulsa con Ctrl + Z mientras está a la vista. `seconds`, si hace
+#. / falta más tiempo que en un aviso cualquiera.
+#: src/window.rs:204
+msgid "_Undo"
+msgstr "_Deshacer"
+
+#: src/window.rs:301
+msgid ""
+"They will not ring while the application is closed. If you open it again "
+"before they end, they will still be there."
+msgstr ""
+"Con la aplicación cerrada no sonarán. Si la vuelves a abrir antes de que "
+"acaben, seguirán ahí."
+
+#: src/window.rs:303
+msgid "_Close"
+msgstr "_Cerrar"
+
+#: src/window.rs:351
+msgid "Signing out removes them"
+msgstr "Al cerrar la sesión se borran"
+
+#: src/window.rs:366
+#, rust-format
+msgid "If you sign out now, {n} change made on this device will be lost"
+msgid_plural ""
+"If you sign out now, {n} changes made on this device will be lost"
+msgstr[0] ""
+"Si cierras la sesión ahora, se perderá {n} cambio hecho en este equipo"
+msgstr[1] ""
+"Si cierras la sesión ahora, se perderán {n} cambios hechos en este equipo"
+
+#: src/window.rs:371
+msgid "There Are Changes Not Sent Yet"
+msgstr "Hay cambios sin enviar"
+
+#: src/window.rs:375
+msgid "There Are Timers Running"
+msgstr "Hay temporizadores en marcha"
+
+#: src/window.rs:473
+msgid ""
+"The system keyring is not available, so you will have to sign in every time"
+msgstr ""
+"El llavero del sistema no está disponible, así que tendrás que iniciar la "
+"sesión cada vez"
+
+#: src/window.rs:486
+msgid ""
+"The session could not be saved: you will have to sign in again next time"
+msgstr ""
+"No se ha podido guardar la sesión: tendrás que volver a entrar la próxima vez"
+
+#: src/window.rs:564
+msgid ""
+"Your session has ended. Sign in again to send the changes made on this "
+"device."
+msgstr ""
+"Tu sesión ha terminado. Vuelve a entrar para enviar los cambios hechos en "
+"este equipo."
+
+#: src/window.rs:566
+msgid "Your session has ended. Sign in again."
+msgstr "Tu sesión ha terminado. Vuelve a entrar."
+
+#: src/window.rs:578
+msgid ""
+"The server could not be told: you can also close this session from your "
+"account"
+msgstr ""
+"No se ha podido avisar al servidor: también puedes cerrar esta sesión desde "
+"tu cuenta"

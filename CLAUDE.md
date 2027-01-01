@@ -1,0 +1,53 @@
+# Coquus para GNOME: guía para trabajar en este proyecto
+
+- Antes de dar algo por terminado: `./comprobar desktop` en la raíz. No desactives reglas ni pruebas para que pase.
+- El modelo es la aplicación de Aediles: misma pila y mismas convenciones. La interfaz sigue las guías de GNOME.
+- `core/` no usa nada de GTK. Las vistas leen la copia local con `Client::library()`, nunca la respuesta de la API.
+- Un modelo nuevo de la API entra en `core/tests/contract.rs`, y un parámetro nuevo del listado también. Un valor o un `code` desconocido no puede romper nada: la API puede añadir otros en `v1` (`../docs/api.md`).
+- Todo lo que use Tokio (la red, los tiempos) se crea dentro de `run()` o de `runtime().spawn(async move { … })`. Un `tokio::time::timeout` creado en el hilo de GTK hace fallar la aplicación al ejecutarse, no al compilar.
+- La renovación del token (`auth.rs`) termina aunque nadie la espere, y guarda en el llavero antes de usar: el token de renovación vale una sola vez y repetirlo cierra la sesión entera. Por eso la ventana espera a `Session::close()` antes de cerrarse.
+- Todo lo que cambia una receta pasa por `Client` (`annotate`, `save_recipe`, `delete_recipe`, `resolve`…), que lo aplica en la copia, lo apunta en la cola y avisa con `recipe-changed`. Lo que llega del servidor avisa con `synced`. Con cualquiera de las dos, cada vista vuelve a leer lo que enseña.
+- La copia tiene todas las recetas: ordenar, filtrar y buscar se hace en ella (`store.rs`, `search.rs`), con el mismo resultado que en la API. Si cambia en un sitio, cambia en el otro.
+- Las reglas de la sincronización y de los conflictos están en `../docs/sincronizacion.md`. Un cambio sale de la cola solo si contesta la API (`is_refusal()`): lo que conteste otro, como la página de registro de una wifi, es estar sin conexión. Lo escrito de una receta no se descarta nunca sin preguntar.
+- No hay que mirar si hay conexión para decidir si se puede hacer algo: se hace, y ya se enviará. `is_offline()` solo sirve para no esperar en vano y para lo que de verdad la necesita (subir fotos).
+- Lo que se está cocinando (raciones, marcas y temporizadores) se cambia solo por `Client::kitchen()`, que lo guarda y avisa. Las vistas leen de ahí con su señal.
+- Quien escucha un objeto que dura más que él usa `watch()`, que se desconecta solo.
+- Las reglas de las cantidades y de los tiempos son las mismas en la web, Android y el escritorio, con los mismos casos en las pruebas (`../docs/modelo-datos.md`). Un cambio va a los tres sitios.
+- El sonido se repite volviendo a reproducirlo al acabar: `gtk::MediaStream::set_loop()` se queda parado con GStreamer.
+- Lo que se edita de una receta está en `core/src/form.rs`, con las reglas y los casos de la web y de Android (`form.ts`, `RecipeForm.kt`): un cambio va a los tres sitios. El editor solo lo pinta: cada cambio se apunta en el formulario, y al añadir, quitar o mover filas la lista se pinta otra vez desde él.
+- Una fila del editor no captura su propio campo en sus manejadores (se sujetaría a sí misma y no se liberaría), y lo que cambia las filas se hace en un `idle`, fuera del manejador de la fila que lo pide.
+- Al arrastrar una fila viaja la fila, no un texto: un campo de texto aceptaría el texto y lo escribiría.
+- Al guardar una receta se envía siempre la `version` que se empezó a editar, y el identificador de una nueva lo pone la aplicación (`new_id()`): repetir el envío no la duplica.
+- Para medir fugas, `GTK_IM_MODULE=gtk-im-context-simple`: con el módulo de IBus en X11, GTK no libera ningún `GtkTextView`, sea de quien sea.
+- Lo que solo puede hacer quien administra es una acción de la ventana que se activa con `enable_admin_actions()`, y su entrada del menú lleva `hidden-when = action-disabled`: a quien no puede no se le enseña. La API lo comprueba de todos modos.
+- Tras cambiar una categoría o una etiqueta se vuelven a pedir los catálogos y las recetas, que llevan dentro sus nombres (`Browser::catalogs_changed()`).
+- Lo que la cuenta apunta de una receta (favorita, valoración, notas, días cocinados) pasa siempre por `Client::annotate()`: se ve al momento, y si el servidor no lo acepta se deshace y se avisa (`refused`). La ficha no se vuelve a pintar por ello: lo enseña su panel (`personal_panel.rs`).
+- El día que se cocina lo pone la aplicación, en hora local (`i18n::today()`), y se mira al pulsar, no al abrir la ficha.
+- Las fotos de una receta van en el formulario (`PhotoRow`), con el identificador que elige la aplicación al añadirlas. Se suben en cuanto se añaden; la que aún no ha llegado no se envía con la receta, y mientras haya alguna de camino no se guarda.
+- El editor recibe los ficheros soltados en la fase de captura: si no, un campo de texto se los queda. Y al pegar solo se queda con ficheros o con una imagen sin texto; el texto lo pega el campo.
+- Una foto acercada (`zoom_picture.rs`) apaga el arrastre del carrusel, y al pasar a otra vuelve a su tamaño. La grande se pide solo al acercarla.
+- En el visor (`photo_viewer.rs`) cada página del carrusel se expande: si no, por el borde asoma la siguiente. Solo se piden en grande la foto que se ve y sus vecinas.
+- La sesión abierta es de la aplicación (`RecetasApplication::restore_client()`), no de la ventana: la comparten la ventana y la búsqueda de GNOME. Dos sesiones a la vez renovarían el token cada una por su lado y la segunda se quedaría fuera. Se cierra con la ventana y al salir.
+- Arrancada por GNOME solo para buscar no hay ventana: nada de lo que hace el servicio de búsqueda puede dar por hecha una. Por eso la cocina (`Client::kitchen()`) no se abre hasta que alguien la pide: sin ventana no deben sonar temporizadores.
+- La hoja impresa (`print.rs`) se coloca línea a línea, y los márgenes los pone ella: sale igual con cualquier impresora. De una impresión a otra se recuerdan la impresora y el papel, nunca el fichero: con el portal, GTK deja ahí uno temporal suyo.
+- Al lado de los pasos, los ingredientes llevan un ancho mínimo (`INGREDIENTS_WIDTH`): GTK reparte según lo que cada columna pediría en una sola línea, y un paso largo los arrinconaría.
+- Si cambian las tablas de la copia local, se sube `VERSION` en `store.rs`: se vacía y se vuelve a pedir. La cola (`outbox.rs`) no se puede vaciar, porque es lo único que hay de esos cambios: lo que guardó una versión anterior se tiene que seguir leyendo.
+- Para probar sin conexión, un proxy que la corte (`http_proxy`), no parar la API: así se ve también qué pasa cuando se pierde la respuesta de algo que sí se guardó.
+- Los textos van en inglés con `gettext()`, fuera de `glib::clone!` y de cualquier otro macro: dentro, `xgettext` no los ve. Después se traducen en `po/es.po`; `check-translations.py` avisa de los que falten.
+- Estilo de los textos (guías de GNOME): una frase suelta no lleva punto final, dos o más sí. En inglés, mayúscula en cada palabra para títulos, botones, menús, campos e interruptores; solo en la primera para los desplegables con sus opciones y los botones de giro. Entre un número y su unidad va U+202F, escrito tal cual.
+- Fuera de una cabecera, un botón lleva icono o texto, no los dos (las filas con aspecto de botón sí pueden). Y uno solo destacado (`suggested-action`) por vista. Las excepciones están en el README.
+- Un botón no se puede pulsar hasta que lo que haría sea válido; el atajo de teclado dice por qué no.
+- Todo control con un texto fijo lleva tecla de acceso (`use_underline`), sin repetir letra en la misma vista, ni en inglés ni en español.
+- Una espera se enseña con `waiting()`, que tarda un segundo en salir. Lo que se puede deshacer se ofrece con `offer_undo()`, que además atiende Ctrl + Z.
+- Un aviso sale en el sitio de avisos más cercano al widget que se le da: se le da el que está en la vista (`Browser::notices()`), no el que va por debajo.
+- A un widget de libadwaita se le añade una clase con `add_css_class()`. Con `css_classes()` pierde las suyas.
+- En una señal o una tarea, los widgets se capturan con `#[weak]`. Al cerrar una ficha no puede quedar nada que la sujete.
+- Lo que va dentro de una vista se mide con su propio `BreakpointBin`, porque comparte la ventana con la barra lateral.
+- Todo se tiene que poder hacer con el teclado, y cada botón sin texto lleva `tooltip_text`. Un cambio se mira en claro, en oscuro y en 360 píxeles de ancho.
+- Lo que no recibe el foco no lo lee un lector de pantalla: el texto que importa va en la descripción de lo que sí lo recibe (el paso, en su botón), o se anuncia con `announce()`. Lo que se anuncia al abrir una página se dice en `shown()`: antes, el cambio de foco lo tapa.
+- Orca lee de una fila el texto de sus etiquetas, no el nombre accesible que se les ponga. Y un `ScrolledWindow` solo admite nombre y descripción si se crea con el papel `Group`.
+- Con el foco en un `ScrolledWindow`, el tabulador se salta lo que tiene dentro: la ficha lo mete a mano (`recipe_page.rs`).
+- Donde es la aplicación la que elige que algo se deslice, se mira `reduced_motion()` y se funde o cambia sin transición. De lo demás se encargan GTK y libadwaita.
+- Para oír la aplicación con Orca sin que suene: en una sesión con otro `XDG_RUNTIME_DIR`, speech-dispatcher no encuentra salida de audio; `orca --debug-file` y, en el registro, las líneas «SPEECH DISPATCHER: Speaking».
+- Los iconos no se editan: se añaden a la lista de `build-aux/icons.py` y se regeneran.
+- Al cambiar `Cargo.lock`, `python3 build-aux/flatpak-cargo-sources.py`.

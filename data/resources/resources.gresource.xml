@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gresources>
+  <gresource prefix="/com/jamonete/Recetas">
+    <!-- AdwApplication carga este diálogo solo y crea la acción app.shortcuts (Ctrl+?) -->
+    <file compressed="true" preprocess="xml-stripblanks" alias="shortcuts-dialog.ui">ui/shortcuts-dialog.ui</file>
+    <file compressed="true">style.css</file>
+    <file compressed="true">timer.wav</file>
+    <file compressed="true" alias="metainfo.xml">../com.jamonete.Recetas.metainfo.xml.in</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/recetas-category-appetizer-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/recetas-category-dessert-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/recetas-category-drink-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/recetas-category-first-course-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/recetas-category-fish-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/recetas-category-meat-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/recetas-category-other-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/recetas-category-sauce-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/recetas-category-side-dish-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/recetas-clock-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/recetas-cook-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/recetas-difficulty-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/recetas-favorite-outline-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/recetas-favorite-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/recetas-ingredients-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/recetas-recipes-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/recetas-servings-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/recetas-source-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/recetas-tag-symbolic.svg</file>
+    <file preprocess="xml-stripblanks">icons/scalable/actions/recetas-timer-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="icons/scalable/apps/com.jamonete.Recetas.svg">../icons/hicolor/scalable/apps/com.jamonete.Recetas.svg</file>
+    <file preprocess="xml-stripblanks" alias="icons/scalable/apps/com.jamonete.Recetas-symbolic.svg">../icons/hicolor/symbolic/apps/com.jamonete.Recetas-symbolic.svg</file>
+    <file preprocess="xml-stripblanks" alias="icons/scalable/apps/com.jamonete.Recetas.Devel.svg">../icons/hicolor/scalable/apps/com.jamonete.Recetas.Devel.svg</file>
+    <file preprocess="xml-stripblanks" alias="icons/scalable/apps/com.jamonete.Recetas.Devel-symbolic.svg">../icons/hicolor/symbolic/apps/com.jamonete.Recetas-symbolic.svg</file>
+  </gresource>
+</gresources>

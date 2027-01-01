@@ -1,0 +1,9 @@
+version: 2
+
+updates:
+  # Sus peticiones no regeneran cargo-sources.json: hay que hacerlo antes de integrarlas
+  - package-ecosystem: cargo
+    directory: /
+    schedule: { interval: weekly }
+    groups:
+      menores: { update-types: [minor, patch] }
