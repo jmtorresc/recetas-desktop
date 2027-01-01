@@ -1,6 +1,7 @@
 # Coquus para GNOME: guía para trabajar en este proyecto
 
-- Antes de dar algo por terminado: `./comprobar desktop` en la raíz. No desactives reglas ni pruebas para que pase.
+- **Repositorio:** esto es `recetas-desktop` (público), clonado en `Desktop/` dentro del servidor (`recetas-server`, privado), que es la carpeta de arriba: `../docs`, `../Api`, `../marca` y `./comprobar` son suyos. Los cambios de aquí se confirman y se suben aquí (`git -C Desktop …`), nunca desde la raíz. Un cambio que toca también la API son dos commits, uno en cada repositorio, y el del servidor se sube y se despliega antes. Pasos en `README.md`, «Paquete» (etiqueta `desktop-vX.Y.Z`). No cambies el correo de git de este clon (el `noreply` de GitHub): el repositorio es público.
+- Antes de dar algo por terminado: `./comprobar desktop` en la raíz del servidor (`..`). No desactives reglas ni pruebas para que pase.
 - El modelo es la aplicación de Aediles: misma pila y mismas convenciones. La interfaz sigue las guías de GNOME.
 - `core/` no usa nada de GTK. Las vistas leen la copia local con `Client::library()`, nunca la respuesta de la API.
 - Un modelo nuevo de la API entra en `core/tests/contract.rs`, y un parámetro nuevo del listado también. Un valor o un `code` desconocido no puede romper nada: la API puede añadir otros en `v1` (`../docs/api.md`).

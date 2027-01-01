@@ -2,6 +2,10 @@
 
 Aplicación de escritorio de Coquus: Rust, GTK 4 y libadwaita, empaquetada en Flatpak. Sigue las [guías de interfaz de GNOME](https://developer.gnome.org/hig/).
 
+Coquus es un recetario para una casa: las recetas con sus ingredientes, pasos y fotos, para consultarlas y cocinar con ellas. Tiene tres aplicaciones, las tres software libre: [Android](https://github.com/jmtorresc/recetas-android), [GNOME](https://github.com/jmtorresc/recetas-desktop) y [web](https://github.com/jmtorresc/recetas-web). Todas se conectan a un servidor de Coquus, cuyo código no es público.
+
+Este es uno de los cuatro repositorios de Coquus: el del servidor (`recetas-server`: API, despliegue y documentación, no público) y uno por aplicación. Para desarrollar, este se clona dentro del repositorio del servidor con el nombre `Desktop`, junto a `Web` y `Android`. Las rutas `docs/…`, `Api/…`, `marca/…` y `./comprobar` que aparecen en este documento y en los comentarios del código se refieren a esa disposición: son del servidor. Los cambios de esta aplicación se confirman, se etiquetan (`desktop-vX.Y.Z`) y se suben aquí.
+
 Hace esto:
 
 - **Recorrer** las recetas por categoría, por etiqueta o solo las favoritas, ordenadas por título, por las últimas añadidas o por las mejor valoradas.
@@ -114,7 +118,7 @@ La primera vez que se entra se descarga el recetario entero, con las fotos en pe
 - Al cerrar la sesión se avisa de los cambios que se perderían. Si la cierra el servidor, se envían al volver a entrar con la misma cuenta.
 - Hace falta conexión para añadir fotos o una fuente y para gestionar las categorías y las etiquetas.
 
-El protocolo y las reglas están en [Sincronización](../docs/sincronizacion.md).
+El protocolo y las reglas están en Sincronización (`docs/sincronizacion.md`, en el servidor).
 
 ## En papel
 
@@ -128,7 +132,7 @@ Cerrada, la aplicación no puede sonar: por eso pregunta antes de cerrarse. Los 
 
 ## Desarrollo
 
-Hacen falta Rust ≥ 1.92, GTK ≥ 4.22 y libadwaita ≥ 1.9 con sus cabeceras, Meson, `gettext`, `desktop-file-utils`, `appstream`, y la API en marcha (`docker compose up -d` en la raíz). Para el paquete, `flatpak-builder` con `org.gnome.Sdk//51` y la extensión `rust-stable`.
+Hacen falta Rust ≥ 1.92, GTK ≥ 4.22 y libadwaita ≥ 1.9 con sus cabeceras, Meson, `gettext`, `desktop-file-utils`, `appstream`, y la API en marcha (`docker compose up -d` en el repositorio del servidor). Para el paquete, `flatpak-builder` con `org.gnome.Sdk//51` y la extensión `rust-stable`.
 
 ```bash
 cargo run
@@ -156,7 +160,7 @@ Al añadir o cambiar un texto hay que actualizar la plantilla y la traducción:
 meson compile -C _build recetas-pot recetas-update-po
 ```
 
-Los iconos de las categorías son los de la web y el de la aplicación sale de [`marca/`](../marca). Se generan (hacen falta los `node_modules` de `Web/`):
+Los iconos de las categorías son los de la web y el de la aplicación sale de `marca/`. Se generan (hacen falta los `node_modules` de `Web/`):
 
 ```bash
 python3 build-aux/icons.py
@@ -166,7 +170,7 @@ El sonido de los temporizadores, `data/resources/timer.wav`, lo genera `build-au
 
 ## Pruebas y calidad
 
-`./comprobar desktop`, en la raíz, pasa todo lo que tiene que pasar un cambio. Es lo mismo que `build-aux/check.sh`:
+`./comprobar desktop`, en el repositorio del servidor, pasa todo lo que tiene que pasar un cambio. Es lo mismo que `build-aux/check.sh`:
 
 - el formato y Clippy sin admitir avisos, con las versiones mínimas de GTK y libadwaita y con las del runtime de GNOME;
 - las pruebas: los modelos se comparan con el contrato de la API (`Api/openapi/v1.json`), y la sesión y la copia local van contra un servidor simulado;
@@ -187,8 +191,19 @@ Con `--devel` construye la de desarrollo: se instala junto a la publicada, con s
 Para publicar una versión, escribe sus notas en `data/com.jamonete.Recetas.metainfo.xml.in` y cambia el número en todas partes con:
 
 ```bash
-build-aux/bump-version.sh 0.16.0
+build-aux/bump-version.sh X.Y.Z
 ```
+
+Después, las traducciones (`meson compile -C _build recetas-pot recetas-update-po` y revisar `po/es.po`), `build-aux/check.sh`, y commit, etiqueta y subida en este repositorio:
+
+```bash
+git commit -am "Coquus para GNOME X.Y.Z: …"
+git tag -a desktop-vX.Y.Z -m "Coquus para GNOME X.Y.Z"
+git push origin main desktop-vX.Y.Z
+build-aux/build-flatpak.sh
+```
+
+Si la versión usa algo nuevo de la API, el servidor se sube y se despliega antes (`docs/despliegue.md`).
 
 ## Seguridad
 
